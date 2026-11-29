@@ -32,6 +32,7 @@
                             class="w-full bg-white rounded-lg p-2"
                             placeholder="請輸入Email"
                             rules="required|email"
+                            autocomplete="username"
                         >
                         </Field>
                         <ErrorMessage
